@@ -1,0 +1,18 @@
+__pycache__/
+.venv/
+*.egg-info/
+*.py[cod]
+
+/listfiles/
+/origin_maps/
+/tmp/
+/out/
+/tools/
+
+# treesitter dll compiled by build_grammar.py
+/youtdcn2/jass.dll
+
+AGENTS.md
+.kilo/
+
+*.mo

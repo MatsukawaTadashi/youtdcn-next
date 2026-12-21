@@ -1,0 +1,233 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: youtdcn2\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#. 译文分歧, 待人工选择:
+#. [1] 普通  (例: jass/E8e/28)
+#. [2] 小兵  (例: jass/twv/1)
+#: YouTD_RF_v1.2d_icecrown/jass/EUe/28
+msgctxt "YouTD_RF_v1.2d_icecrown/jass/EUe/28"
+msgid "Normal"
+msgstr "普通"
+
+#. 译文分歧, 待人工选择:
+#. [1] 随机  (例: jass/E8e/39)
+#. [2] 完全随机  (例: jass/lyv/8)
+#: YouTD_RF_v1.2d_icecrown/jass/EUe/39
+msgctxt "YouTD_RF_v1.2d_icecrown/jass/EUe/39"
+msgid "Random"
+msgstr "随机"
+
+#. 译文分歧, 待人工选择:
+#. [1] 普通  (例: jass/E8e/28)
+#. [2] 小兵  (例: jass/twv/1)
+#: YouTD_RF_v1.2d_icecrown/jass/IBx/28
+msgctxt "YouTD_RF_v1.2d_icecrown/jass/IBx/28"
+msgid "Normal"
+msgstr "普通"
+
+#. 译文分歧, 待人工选择:
+#. [1] 随机  (例: jass/E8e/39)
+#. [2] 完全随机  (例: jass/lyv/8)
+#: YouTD_RF_v1.2d_icecrown/jass/IBx/39
+msgctxt "YouTD_RF_v1.2d_icecrown/jass/IBx/39"
+msgid "Random"
+msgstr "随机"
+
+#: YouTD_RF_v1.2d_icecrown/jass/Oye/5
+msgctxt "YouTD_RF_v1.2d_icecrown/jass/Oye/5"
+msgid ""
+"<c:ffFFFF00>The Underworld Portal is secure again,\n"
+"so the denizens of the shadowlands\n"
+"come out to celebrate their champion.\n"
+"\n"
+"<c:ffFFBF00>Congratulations! The victory is yours...\n"
+"</c>"
+msgstr ""
+"<c:ffFFFF00>冥界大门已重归安全,\n"
+"暗影界的生灵们纷纷现身\n"
+"为他们的勇士欢呼庆贺.\n"
+"\n"
+"<c:ffFFBF00>恭喜! 你获得了胜利...\n"
+"</c>"
+
+#. 译文分歧, 待人工选择:
+#. [1] 随机  (例: jass/E8e/39)
+#. [2] 完全随机  (例: jass/lyv/8)
+#: YouTD_RF_v1.2d_icecrown/jass/llv/8
+msgctxt "YouTD_RF_v1.2d_icecrown/jass/llv/8"
+msgid "Random"
+msgstr "完全随机"
+
+#. 译文分歧, 待人工选择:
+#. [1] 普通  (例: jass/E8e/28)
+#. [2] 小兵  (例: jass/twv/1)
+#: YouTD_RF_v1.2d_icecrown/jass/tkv/1
+msgctxt "YouTD_RF_v1.2d_icecrown/jass/tkv/1"
+msgid "Normal"
+msgstr "小兵"
+
+#. 原文变更: Priest (旧译 牧师)
+#: YouTD_RF_v1.2d_icecrown/slk/uncategorized/vDA3/name
+msgctxt "YouTD_RF_v1.2d_icecrown/slk/uncategorized/vDA3/name"
+msgid "Cultist"
+msgstr "邪教徒"
+
+#. 原文变更: Raccoon (旧译 浣熊)
+#: YouTD_RF_v1.2d_icecrown/slk/uncategorized/vDA8/name
+msgctxt "YouTD_RF_v1.2d_icecrown/slk/uncategorized/vDA8/name"
+msgid "Spooky Ghost"
+msgstr "诡异幽灵"
+
+#. 原文变更: YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c> (旧译 YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c>)
+#: YouTD_RF_v1.2d_icecrown/ui/w3i/map_name
+msgctxt "YouTD_RF_v1.2d_icecrown/ui/w3i/map_name"
+msgid "YouTD RF v{0}d <c:ffade2ff>Icecrown</c>"
+msgstr "YouTD RF v{0}d <c:ffade2ff>Icecrown</c>"
+
+#. 原文变更: YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c> (旧译 YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c>)
+#: YouTD_RF_v1.2d_ruins/ui/w3i/map_name
+msgctxt "YouTD_RF_v1.2d_ruins/ui/w3i/map_name"
+msgid "YouTD RF v{0}d <c:ffffe570>Ruins</c>"
+msgstr "YouTD RF v{0}d <c:ffffe570>Ruins</c>"
+
+#. 原文变更: Sexy Chick (旧译 精灵少妇)
+#: YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA0/name
+msgctxt "YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA0/name"
+msgid "Hell Warrior"
+msgstr "地狱战士"
+
+#. 原文变更: Worker (旧译 工人)
+#: YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA1/name
+msgctxt "YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA1/name"
+msgid "Underworld Beast"
+msgstr "冥界凶兽"
+
+#. 原文变更: Priest (旧译 牧师)
+#: YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA3/name
+msgctxt "YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA3/name"
+msgid "Hell Rider"
+msgstr "地狱骑士"
+
+#. 原文变更: Lazy Guy (旧译 懒汉)
+#: YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA6/name
+msgctxt "YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA6/name"
+msgid "Minion"
+msgstr "仆从"
+
+#. 原文变更: Elegant Guy (旧译 精英人士)
+#: YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA7/name
+msgctxt "YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA7/name"
+msgid "Lava Creature"
+msgstr "岩浆生物"
+
+#. 原文变更: Raccoon (旧译 浣熊)
+#: YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA8/name
+msgctxt "YouTD_W3_v1.2d_dungeon/slk/uncategorized/vDA8/name"
+msgid "Hellpig"
+msgstr "地狱猪"
+
+#. 原文变更: YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c> (旧译 YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c>)
+#: YouTD_W3_v1.2d_dungeon/ui/w3i/map_name
+msgctxt "YouTD_W3_v1.2d_dungeon/ui/w3i/map_name"
+msgid "YouTD W{0} v{1}d  <c:ffbf430a>Dungeon</c>"
+msgstr "YouTD W{0} v{1}d  <c:ffbf430a>Dungeon</c>"
+
+#. 译文分歧, 待人工选择:
+#. [1] 普通  (例: jass/E8e/28)
+#. [2] 小兵  (例: jass/twv/1)
+#: YouTD_W3_v1.2d_icecrown/jass/EUe/28
+msgctxt "YouTD_W3_v1.2d_icecrown/jass/EUe/28"
+msgid "Normal"
+msgstr "普通"
+
+#. 译文分歧, 待人工选择:
+#. [1] 随机  (例: jass/E8e/39)
+#. [2] 完全随机  (例: jass/lyv/8)
+#: YouTD_W3_v1.2d_icecrown/jass/EUe/39
+msgctxt "YouTD_W3_v1.2d_icecrown/jass/EUe/39"
+msgid "Random"
+msgstr "随机"
+
+#. 译文分歧, 待人工选择:
+#. [1] 普通  (例: jass/E8e/28)
+#. [2] 小兵  (例: jass/twv/1)
+#: YouTD_W3_v1.2d_icecrown/jass/IBx/28
+msgctxt "YouTD_W3_v1.2d_icecrown/jass/IBx/28"
+msgid "Normal"
+msgstr "普通"
+
+#. 译文分歧, 待人工选择:
+#. [1] 随机  (例: jass/E8e/39)
+#. [2] 完全随机  (例: jass/lyv/8)
+#: YouTD_W3_v1.2d_icecrown/jass/IBx/39
+msgctxt "YouTD_W3_v1.2d_icecrown/jass/IBx/39"
+msgid "Random"
+msgstr "随机"
+
+#: YouTD_W3_v1.2d_icecrown/jass/Oye/5
+msgctxt "YouTD_W3_v1.2d_icecrown/jass/Oye/5"
+msgid ""
+"<c:ffFFFF00>The Underworld Portal is secure again,\n"
+"so the denizens of the shadowlands\n"
+"come out to celebrate their champion.\n"
+"\n"
+"<c:ffFFBF00>Congratulations! The victory is yours...\n"
+"</c>"
+msgstr ""
+"<c:ffFFFF00>冥界大门已重归安全,\n"
+"暗影界的生灵们纷纷现身\n"
+"为他们的勇士欢呼庆贺.\n"
+"\n"
+"<c:ffFFBF00>恭喜! 你获得了胜利...\n"
+"</c>"
+
+#. 译文分歧, 待人工选择:
+#. [1] 随机  (例: jass/E8e/39)
+#. [2] 完全随机  (例: jass/lyv/8)
+#: YouTD_W3_v1.2d_icecrown/jass/llv/8
+msgctxt "YouTD_W3_v1.2d_icecrown/jass/llv/8"
+msgid "Random"
+msgstr "完全随机"
+
+#. 译文分歧, 待人工选择:
+#. [1] 普通  (例: jass/E8e/28)
+#. [2] 小兵  (例: jass/twv/1)
+#: YouTD_W3_v1.2d_icecrown/jass/tkv/1
+msgctxt "YouTD_W3_v1.2d_icecrown/jass/tkv/1"
+msgid "Normal"
+msgstr "小兵"
+
+#. 原文变更: Priest (旧译 牧师)
+#: YouTD_W3_v1.2d_icecrown/slk/uncategorized/vDA3/name
+msgctxt "YouTD_W3_v1.2d_icecrown/slk/uncategorized/vDA3/name"
+msgid "Cultist"
+msgstr "邪教徒"
+
+#. 原文变更: Raccoon (旧译 浣熊)
+#: YouTD_W3_v1.2d_icecrown/slk/uncategorized/vDA8/name
+msgctxt "YouTD_W3_v1.2d_icecrown/slk/uncategorized/vDA8/name"
+msgid "Spooky Ghost"
+msgstr "诡异幽灵"
+
+#. 原文变更: YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c> (旧译 YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c>)
+#: YouTD_W3_v1.2d_icecrown/ui/w3i/map_name
+msgctxt "YouTD_W3_v1.2d_icecrown/ui/w3i/map_name"
+msgid "YouTD W{0} v{1}d <c:ffade2ff>Icecrown</c>"
+msgstr "YouTD W{0} v{1}d <c:ffade2ff>Icecrown</c>"
+
+#. 原文变更: YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c> (旧译 YouTD W{0} v{1}d <c:ff0bab00>Ashenvale</c>)
+#: YouTD_W3_v1.2d_ruins/ui/w3i/map_name
+msgctxt "YouTD_W3_v1.2d_ruins/ui/w3i/map_name"
+msgid "YouTD W{0} v{1}d <c:ffffe570>Ruins</c>"
+msgstr "YouTD W{0} v{1}d <c:ffffe570>Ruins</c>"
