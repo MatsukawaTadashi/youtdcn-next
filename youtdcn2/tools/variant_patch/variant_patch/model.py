@@ -1,23 +1,14 @@
 from pathlib import Path
-from typing import Literal
 
 from pydantic import BaseModel
 
-from youtdcn2.translate.core.model import Entry
+from youtdcn2.translate.core.model import Entry, Fill
 from youtdcn2.translate.core.writeback.model import WriteReport
-
-PatchState = Literal["base", "text", "scope", "conflict", "missing"]
-
-
-class Match(BaseModel):
-    state: PatchState
-    msgstr: str = ""
-    note: str = ""
 
 
 class Resolved(BaseModel):
     entry: Entry
-    match: Match
+    match: Fill
 
 
 class Issue(BaseModel):

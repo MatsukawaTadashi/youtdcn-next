@@ -1,4 +1,4 @@
-﻿import polib
+import polib
 
 from ..model import Finding, Rule
 from ..utils import TODO_ANY, iter_active

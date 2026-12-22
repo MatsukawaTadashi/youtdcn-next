@@ -24,7 +24,7 @@ PURCHASE_COLORED_RE = re.compile(
 def name_index(rows: list[Translation]) -> dict[str, list[str]]:
     index: dict[str, list[str]] = {}
     for t in rows:
-        if t.msgstr and t.ids and all(ITEM_NAME_RE.fullmatch(i) for i in t.ids):
+        if t.msgstr and ITEM_NAME_RE.fullmatch(t.msgctxt):
             index.setdefault(strip(t.msgid), []).append(t.msgstr)
     return index
 

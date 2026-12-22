@@ -14,12 +14,12 @@ def save_po(path: str | Path, rows: list[Translation]) -> None:
     for r in rows:
         po.append(polib.POEntry(msgid=r.msgid, msgstr=r.msgstr,
                                 msgctxt=r.msgctxt or None, comment=r.note or None,
-                                occurrences=[(i, None) for i in r.ids]))
+                                occurrences=[(r.msgctxt, None)] if r.msgctxt else None))
     po.save(str(path))
 
 
 def load_po(path: str | Path) -> list[Translation]:
     po = polib.pofile(str(path), encoding="utf-8")
     return [Translation(msgid=e.msgid, msgstr=e.msgstr, msgctxt=e.msgctxt or "",
-                        note=e.comment or "", ids=[f for f, _ in e.occurrences])
+                        note=e.comment or "")
             for e in po if e.msgid != ""]

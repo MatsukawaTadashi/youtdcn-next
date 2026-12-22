@@ -53391,7 +53391,7 @@ msgstr "风暴铸造"
 #: slk/tower/cataclysm_cube/cataclysm_cube/ability/1/ubertip
 msgctxt "slk/tower/cataclysm_cube/cataclysm_cube/ability/1/ubertip"
 msgid "Increases the attack speed of towers in <c:ffffff80>{0}</c> range by <c:ffffff80>[{1} x power level]</c> and mana regeneration by <c:ffffff80>[{2} x power level]</c> but consumes mana based on power level and number of towers affected. Mana regeneration is reduced by <c:ffffff80>[{3} x power level x squareroot(towers powered)]%</c>. If the cube's mana reaches zero mana it will deactivate itself for <c:ffffff80>{4}</c> seconds. Does not stack with other Cataclysm Cubes."
-msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的攻击速度，<c:ffffff80>[{2}x功率等级]</c>的法力回复。这座塔的法力回复降低 <c:ffffff80>[{3} x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
+msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的攻击速度，<c:ffffff80>[{2}x功率等级]</c>的法力回复。这座塔的法力回复降低<c:ffffff80>[{3}x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
 
 #: slk/tower/cataclysm_cube/cataclysm_cube/ability/2/tip
 msgctxt "slk/tower/cataclysm_cube/cataclysm_cube/ability/2/tip"
@@ -63785,7 +63785,7 @@ msgstr "星辰预言"
 #: slk/tower/cosmic_cube/cosmic_cube/ability/1/ubertip
 msgctxt "slk/tower/cosmic_cube/cosmic_cube/ability/1/ubertip"
 msgid "Increases the spell crit chance of towers in <c:ffffff80>{0}</c> range by <c:ffffff80>[{1} x power level]</c> and trigger chances by <c:ffffff80>[{2} x power level]</c> but consumes mana based on power level and number of towers affected. Mana regeneration is reduced by <c:ffffff80>[{3} x power level x squareroot(towers powered)]%</c>. If the cube's mana reaches zero mana it will deactivate itself for <c:ffffff80>{4}</c> seconds. Does not stack with other Cosmic Cubes."
-msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的法术暴击几率，<c:ffffff80>[{2}x功率等级]</c>的触发几率。这座塔的法力回复降低 <c:ffffff80>[{3} x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
+msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的法术暴击几率，<c:ffffff80>[{2}x功率等级]</c>的触发几率。这座塔的法力回复降低<c:ffffff80>[{3}x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
 
 #: slk/tower/cosmic_cube/cosmic_cube/ability/2/tip
 msgctxt "slk/tower/cosmic_cube/cosmic_cube/ability/2/tip"
@@ -74383,7 +74383,7 @@ msgstr "神秘造物"
 #: slk/tower/enigma_cube/enigma_cube/ability/1/ubertip
 msgctxt "slk/tower/enigma_cube/enigma_cube/ability/1/ubertip"
 msgid "Increases the spell damage of towers in <c:ffffff80>{0}</c> range by <c:ffffff80>[{1} x power level]</c> and maximum mana by <c:ffffff80>[{2} x power level]</c> but consumes mana based on power level and number of towers affected. Mana regeneration is reduced by <c:ffffff80>[{3} x power level x squareroot(towers powered)]%</c>. If the cube's mana reaches zero mana it will deactivate itself for <c:ffffff80>{4}</c> seconds. Does not stack with or affect other Enigma Cubes."
-msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的法术伤害，<c:ffffff80>[{2}x功率等级]</c>的法力。这座塔的法力回复降低 <c:ffffff80>[{3} x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
+msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的法术伤害，<c:ffffff80>[{2}x功率等级]</c>的法力。这座塔的法力回复降低<c:ffffff80>[{3}x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
 
 #: slk/tower/enigma_cube/enigma_cube/ability/2/tip
 msgctxt "slk/tower/enigma_cube/enigma_cube/ability/2/tip"
@@ -102605,7 +102605,7 @@ msgstr "光爆 - <c:ffffcc00>V"
 #: slk/tower/holy_energy/holy_energy/autocast/0/ubertip/line/0
 msgctxt "slk/tower/holy_energy/holy_energy/autocast/0/ubertip/line/0"
 msgid "Stuns all towers and all enemies in <c:ffFFFF80>{0}</c> range for <c:ffFFFF80>{1}</c> seconds. "
-msgstr "击晕所有的塔和所有的敌人在<c:ffFFFF80>{0}</c>范围内持续<c:ffFFFF80>{1}</c>秒。 "
+msgstr "击晕<c:ffFFFF80>{0}</c>范围内的所有的塔和敌人，持续<c:ffFFFF80>{1}</c>秒。 "
 
 #: slk/tower/holy_energy/holy_energy/autocast/0/ubertip/line/2
 msgctxt "slk/tower/holy_energy/holy_energy/autocast/0/ubertip/line/2"
@@ -102725,7 +102725,7 @@ msgstr "<c:ffCCFF00>光爆</c>"
 #: slk/tower/holy_energy/holy_energy/ubertip/line/14
 msgctxt "slk/tower/holy_energy/holy_energy/ubertip/line/14"
 msgid "Stuns all towers and units."
-msgstr "击晕所有塔和所有敌人。"
+msgstr "击晕所有塔和敌人。"
 
 #: slk/tower/holy_energy/holy_energy/ubertip/line/15
 msgctxt "slk/tower/holy_energy/holy_energy/ubertip/line/15"
@@ -104160,7 +104160,7 @@ msgstr "冷凝器"
 #: slk/tower/ice_cube/ice_cube/ability/1/ubertip
 msgctxt "slk/tower/ice_cube/ice_cube/ability/1/ubertip"
 msgid "Increases the attack critical strike damage of towers in <c:ffffff80>{0}</c> range by <c:ffffff80>[{1} x power level]</c> and debuff resistance by <c:ffffff80>[{2} x power level]</c> but consumes mana based on power level and number of towers affected. Mana regeneration is reduced by <c:ffffff80>[{3} x power level x squareroot(towers powered)]%</c>. If the cube's mana reaches zero mana it will deactivate itself for <c:ffffff80>{4}</c> seconds. Does not stack with other Ice Cubes."
-msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的暴击伤害，<c:ffffff80>[{2}x功率等级]</c>的减益抗性。这座塔的法力回复降低 <c:ffffff80>[{3} x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
+msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的暴击伤害，<c:ffffff80>[{2}x功率等级]</c>的减益抗性。这座塔的法力回复降低<c:ffffff80>[{3}x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
 
 #: slk/tower/ice_cube/ice_cube/ability/2/tip
 msgctxt "slk/tower/ice_cube/ice_cube/ability/2/tip"
@@ -107405,7 +107405,7 @@ msgstr "炼狱灌注"
 #: slk/tower/inferno_cube/inferno_cube/ability/1/ubertip
 msgctxt "slk/tower/inferno_cube/inferno_cube/ability/1/ubertip"
 msgid "Increases the crit chance of towers in <c:ffffff80>{0}</c> range by <c:ffffff80>[{1} x power level]</c> and attack damage by <c:ffffff80>[{2} x power level]</c> but consumes mana based on power level and number of towers affected. Mana regeneration is reduced by <c:ffffff80>[{3} x power level x squareroot(towers powered)]%</c>. If the cube's mana reaches zero mana it will deactivate itself for <c:ffffff80>{4}</c> seconds. Does not stack with other Inferno Cubes."
-msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的暴击几率，<c:ffffff80>[{2}x功率等级]</c>的攻击力。这座塔的法力回复降低 <c:ffffff80>[{3} x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
+msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的暴击几率，<c:ffffff80>[{2}x功率等级]</c>的攻击力。这座塔的法力回复降低<c:ffffff80>[{3}x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
 
 #: slk/tower/inferno_cube/inferno_cube/ability/2/tip
 msgctxt "slk/tower/inferno_cube/inferno_cube/ability/2/tip"
@@ -174785,7 +174785,7 @@ msgstr "死灵容器"
 #: slk/tower/soul_cube/soul_cube/ability/1/ubertip
 msgctxt "slk/tower/soul_cube/soul_cube/ability/1/ubertip"
 msgid "Increases the spell crit damage of towers in <c:ffffff80>{0}</c> range by <c:ffffff80>[{1} x power level]</c> and buff duration by <c:ffffff80>[{2} x power level]</c> but consumes mana based on power level and number of towers affected. Mana regeneration is reduced by <c:ffffff80>[{3} x power level x squareroot(towers powered)]%</c>. If the cube's mana reaches zero mana it will deactivate itself for <c:ffffff80>{4}</c> seconds. Does not stack with other Soul Cubes."
-msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的法术暴击伤害，<c:ffffff80>[{2}x功率等级]</c>的增益持续时间。这座塔的法力回复降低 <c:ffffff80>[{3} x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
+msgstr "提高<c:ffffff80>{0}</c>范围内的塔<c:ffffff80>[{1}x功率等级]</c>的法术暴击伤害，<c:ffffff80>[{2}x功率等级]</c>的增益持续时间。这座塔的法力回复降低<c:ffffff80>[{3}x功率等级x受影响塔数目的平方根]%</c>。如果法力归零，那么会停工<c:ffffff80>{4}</c>秒。同名光环的效果无法叠加。"
 
 #: slk/tower/soul_cube/soul_cube/ability/2/tip
 msgctxt "slk/tower/soul_cube/soul_cube/ability/2/tip"

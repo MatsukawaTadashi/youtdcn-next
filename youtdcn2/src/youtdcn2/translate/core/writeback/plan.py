@@ -7,8 +7,9 @@ from ....parse.w3i import W3I
 from ....parse.w3q import W3Q
 from ....strings.unit.objects import is_quoted
 from ..model import JassLoc, LocatedEntry, SkinLoc, UnitsLoc, W3iLoc, W3qLoc
+from ..po.lookup import Corpus
 from .model import Edit, FilePlan, Resolved, WriteReport
-from .resolve import Corpus, resolve_entry
+from .resolve import resolve_entry
 from .splice import splice
 from .text import TextFile, check_jass, check_value, jass_edits, value_edit
 

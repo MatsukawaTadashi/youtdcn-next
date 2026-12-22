@@ -3,13 +3,15 @@ from collections import Counter
 
 import polib
 
+from ..core.model import TODO_PREFIX
+
 BUY_PREFIX = "购买 "
 TOWER_PREFIX = "slk/tower/"
 NAME_PARTS = 5
 UNIT_FIELDS = ("unit/name", "unit/tip")
 
-TODO_START = re.compile(r"^\[TODO:[^\]]*\]")
-TODO_ANY = re.compile(r"\[TODO:[^\]]*\]")
+TODO_START = re.compile(rf"^{re.escape(TODO_PREFIX)}[^\]]*\]")
+TODO_ANY = re.compile(rf"{re.escape(TODO_PREFIX)}[^\]]*\]")
 IGNORE = re.compile(r"#\s*ignore\b", re.IGNORECASE)
 COLOR = re.compile(r"<c:([0-9A-Fa-f]{8})>|\|c([0-9A-Fa-f]{8})", re.IGNORECASE)
 RESET = re.compile(r"</c>|\|r", re.IGNORECASE)

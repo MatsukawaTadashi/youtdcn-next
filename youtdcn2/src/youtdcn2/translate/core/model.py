@@ -19,7 +19,15 @@ class Translation(BaseModel):
     msgstr: str
     msgctxt: str = ""
     note: str = ""
-    ids: list[str]
+
+
+TODO_PREFIX = "[TODO:"
+
+
+class Fill(BaseModel):
+    state: Literal["exact", "text", "scope", "conflict", "missing"]
+    msgstr: str = ""
+    note: str = ""
 
 
 class JassLoc(BaseModel):

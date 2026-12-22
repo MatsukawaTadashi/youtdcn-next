@@ -1,4 +1,4 @@
-﻿import polib
+import polib
 
 from ..model import Finding, Rule
 from ..utils import COLORED_NAME, color_multiset, entry_id, iter_active, split_todo

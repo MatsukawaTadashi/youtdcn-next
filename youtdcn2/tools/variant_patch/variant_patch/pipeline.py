@@ -14,7 +14,7 @@ from youtdcn2.translate.core.po.io import load_po, save_po
 from youtdcn2.translate.core.writeback.plan import MAX_ERRORS, error_text
 from youtdcn2.translate.pipeline.extract_entries import locate_entries
 from youtdcn2.translate.pipeline.write_map import check_map, write_map
-from variant_patch.match import BaseIndex, index_base, is_filled, match_entry, short, text_groups
+from variant_patch.match import BaseIndex, index_base, is_filled, match_entry, short
 from variant_patch.model import Issue, PatchReport, Resolved, VariantStats, VariantWrite
 
 AUTO = ("text", "scope")
@@ -61,11 +61,11 @@ def build_patch(maps_root: Path, base_po_path: Path, out_patch_po_path: Path) ->
             if r.match.state in MANUAL:
                 pid = patch_id(name, r.entry.id)
                 rows[pid] = Translation(msgid=r.entry.text, msgstr=r.match.msgstr, msgctxt=pid,
-                                        note=r.match.note, ids=[pid])
+                                        note=r.match.note)
                 issues[r.match.state][pid] = Issue(id=pid, msgid=r.entry.text,
-                                                   msgstr=r.match.msgstr, note=r.match.note)
+                                                    msgstr=r.match.msgstr, note=r.match.note)
         stats.append(VariantStats(name=name, entries=len(resolved), states=dict(states)))
-        logger.info(f"patch: {name}: 条目 {len(resolved)}, 原始 po 直接覆盖 {states['base']}, "
+        logger.info(f"patch: {name}: 条目 {len(resolved)}, 原始 po 直接覆盖 {states['exact']}, "
                     f"自动匹配 {sum(states[s] for s in AUTO)}, "
                     f"冲突 {states['conflict']}, 未译 {states['missing']}")
     out = sorted(rows.values(), key=lambda t: t.msgctxt)
@@ -78,7 +78,9 @@ def build_patch(maps_root: Path, base_po_path: Path, out_patch_po_path: Path) ->
                 f"已写出 {out_patch_po_path}")
     if report.conflicts:
         logger.warning(error_text("patch: 译文冲突, 待人工选择", [
-            f"{c.id}: {c.msgid!r} -> " + " | ".join(short(m) for m in text_groups(index, c.msgid))
+            f"{c.id}: {c.msgid!r} -> " + " | ".join(
+                short(m) for m in dict.fromkeys(
+                    t.msgstr for t in index.by_text.get(c.msgid, []) if is_filled(t.msgstr)))
             for c in report.conflicts]))
     if report.missing:
         logger.warning(error_text("patch: 未译条目",
@@ -93,7 +95,7 @@ def patch_rows(patch: list[Translation], map_name: str) -> dict[str, Translation
         if name == map_name:
             if eid in rows:
                 raise ValueError(f"补丁里 {map_name} 的条目重复: {eid}")
-            rows[eid] = t.model_copy(update={"msgctxt": eid, "ids": [eid]})
+            rows[eid] = t.model_copy(update={"msgctxt": eid})
     return rows
 
 
@@ -152,7 +154,7 @@ def write_variants(maps_root: Path, out_root: Path, base_po_path: Path, patch_po
                 x, m = r.entry, r.match
                 if m.state in AUTO:
                     extra.append(Translation(msgid=x.text, msgstr=m.msgstr, msgctxt=x.id,
-                                             note=m.note, ids=[x.id]))
+                                             note=m.note))
                 elif m.state in MANUAL:
                     t = manual.get(x.id)
                     if t is None:

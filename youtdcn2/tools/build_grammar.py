@@ -4,7 +4,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]  # tools/ytd_jass
+ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "vendor" / "tree-sitter-jass" / "src"
 DLL = ROOT / "jass.dll"
 REPO = "https://github.com/WarRaft/tree-sitter-jass.git"
